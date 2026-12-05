@@ -1,0 +1,8 @@
+reason_id,reason,category
+1,Mechanical breakdown,Unplanned
+2,Electrical fault,Unplanned
+3,Material shortage,Unplanned
+4,Blockage or jam,Unplanned
+5,Changeover,Planned
+6,Cleaning,Planned
+7,Planned maintenance,Planned
